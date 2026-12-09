@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d2d">
+<title>Happy Birthday Muskan ✨</title>
+<style>
+:root{--pink:#ff75b9;--gold:#ffd98a;--ink:#170d2d;--glass:rgba(255,255,255,.12)}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;color:#fff;background:#10091f}
+body{overflow:hidden;background:radial-gradient(circle at 18% 15%,#653b87 0,transparent 32%),radial-gradient(circle at 85% 80%,#45285f 0,transparent 35%),linear-gradient(135deg,#10091f,#211139 55%,#10091f)}
+button{font:inherit;cursor:pointer}
+#stars{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.7;animation:twinkle 2.5s infinite alternate}
+@keyframes twinkle{to{opacity:.15;transform:scale(.5)}}
+#app{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:column}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:14px clamp(14px,4vw,38px);gap:12px}
+.brand{font-weight:900;letter-spacing:.08em;font-size:clamp(12px,2vw,15px);color:#ffe6f4}
+.pill{border:1px solid #ffffff35;background:#ffffff12;border-radius:99px;padding:8px 12px;font-size:12px;color:#ffe8f6;backdrop-filter:blur(12px)}
+.progress{height:3px;background:#ffffff18;margin:0 clamp(14px,4vw,38px);border-radius:8px;overflow:hidden}
+.progress span{display:block;height:100%;width:3.57%;background:linear-gradient(90deg,#ff78bd,#ffdc8e);transition:width .5s}
+main{flex:1;display:grid;place-items:center;padding:18px 14px 12px;min-height:0}
+.scene{width:min(100%,900px);min-height:min(72svh,650px);display:none;position:relative;overflow:hidden;border:1px solid #ffffff25;border-radius:30px;padding:clamp(22px,5vw,52px);text-align:center;background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.045));box-shadow:0 30px 90px #0007,inset 0 1px #ffffff25;backdrop-filter:blur(18px);animation:arrive .65s cubic-bezier(.2,.8,.2,1)}
+.scene.active{display:flex;flex-direction:column;align-items:center;justify-content:center}
+@keyframes arrive{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
+.eyebrow{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:#ffd98a;font-weight:800;margin:0 0 14px}
+h1,h2{line-height:1.08;margin:0 0 16px;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,76px);letter-spacing:-.045em}
+h2{font-size:clamp(27px,5vw,48px);letter-spacing:-.03em}
+p{font-size:clamp(15px,2.2vw,18px);line-height:1.7;color:#f7eefa;max-width:650px;margin:8px auto}
+.gold{background:linear-gradient(90deg,#fff0bd,#ffd06c,#fff2c9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pink{color:#ffb6dc}
+.hero-art{height:clamp(150px,28vw,250px);width:100%;display:grid;place-items:center;position:relative;margin:6px 0 20px;perspective:700px}
+.orb{width:clamp(130px,24vw,210px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 25%,#fff8d9,#ffb9df 18%,#bd69c5 48%,#3a225e 75%);box-shadow:0 0 55px #ff9bdc88, inset -20px -25px 45px #26143d88;animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-13px) rotate(5deg)}}
+.ring{position:absolute;width:clamp(190px,35vw,300px);height:70px;border:2px solid #ffe4a5aa;border-radius:50%;transform:rotate(-18deg);box-shadow:0 0 16px #ffdd9b55}
+.sparkle{position:absolute;font-size:clamp(20px,4vw,34px);animation:float 3s ease-in-out infinite}
+.s1{top:12%;left:22%}.s2{right:20%;top:20%;animation-delay:.7s}.s3{bottom:8%;left:30%;animation-delay:1.2s}.s4{right:28%;bottom:10%;animation-delay:.4s}
+.btnrow{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{border:0;border-radius:999px;padding:13px 22px;font-weight:900;color:#29132e;background:linear-gradient(100deg,#ffd98a,#ff9bcf);box-shadow:0 8px 24px #ff84bd33;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn.secondary{color:#fff;background:#ffffff15;border:1px solid #ffffff35;box-shadow:none}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px clamp(14px,4vw,38px) 18px}
+.nav button{min-width:112px}
+.navcenter{font-size:12px;color:#d9c9e5}
+.scene-art{font-size:clamp(76px,14vw,125px);filter:drop-shadow(0 18px 25px #0006);margin:12px 0;animation:float 4s ease-in-out infinite}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;width:min(100%,650px);margin:20px auto 0}
+.tile{padding:18px 14px;border-radius:20px;background:#ffffff12;border:1px solid #ffffff25;min-height:105px;display:grid;place-items:center;gap:8px;transition:.2s}
+.tile b{color:#ffe1a0}.tile span{font-size:30px}
+.tile.clickable{cursor:pointer}.tile.clickable:hover{transform:translateY(-4px);background:#ffffff22}
+.cake{position:relative;width:220px;height:190px;margin:18px auto 8px;perspective:600px}
+.cake-top{position:absolute;top:60px;left:25px;width:170px;height:52px;border-radius:50%;background:linear-gradient(#fff1f6,#ffb1d6);border:3px solid #ffd5e8;z-index:3}
+.cake-side{position:absolute;top:82px;left:25px;width:170px;height:75px;border-radius:0 0 22px 22px;background:linear-gradient(90deg,#d95b9f,#ff9dc9 45%,#bc4d91);box-shadow:inset 0 -12px #a63d7c}
+.cake-base{position:absolute;top:135px;left:10px;width:200px;height:35px;border-radius:50%;background:linear-gradient(#ffe0ed,#c94d92);box-shadow:0 15px 25px #0005}
+.candle{position:absolute;top:22px;left:105px;width:10px;height:48px;border-radius:5px;background:repeating-linear-gradient(45deg,#fff 0 5px,#ff83bc 5px 10px);z-index:4}
+.flame{position:absolute;top:2px;left:101px;width:18px;height:24px;background:radial-gradient(ellipse at 50% 70%,#fff7ad 0 18%,#ffbd52 40%,#ff6c34 70%,transparent 72%);filter:drop-shadow(0 0 12px #ffbb4b);animation:flicker .14s infinite alternate;z-index:5;transform-origin:bottom}
+@keyframes flicker{to{transform:rotate(5deg) scale(.9)}}
+.cake.blown .flame{opacity:0;transform:scale(0);transition:.3s}
+.cake.blown:after{content:"✨";position:absolute;top:0;left:108px;font-size:34px;animation:float 1s infinite}
+.gift{width:155px;height:125px;position:relative;margin:20px auto;cursor:pointer;filter:drop-shadow(0 18px 18px #0005);transition:.3s}
+.gift:hover{transform:translateY(-7px) rotate(-2deg)}
+.gift .box{position:absolute;bottom:0;width:155px;height:95px;border-radius:8px;background:linear-gradient(90deg,#b33c89,#ff83c4,#d94d9c)}
+.gift .lid{position:absolute;top:15px;left:-8px;width:171px;height:28px;border-radius:7px;background:linear-gradient(90deg,#e9a84b,#ffe39a,#d99a43);z-index:2;transition:.6s}
+.gift .ribbon{position:absolute;left:68px;top:15px;width:19px;height:125px;background:#ffe6a1;z-index:3}
+.gift.open .lid{transform:translateY(-65px) rotate(-16deg)}
+.choice{border:1px solid #ffffff35;background:#ffffff12;color:#fff;border-radius:16px;padding:13px 16px;min-width:135px}
+.choice:hover{background:#ffffff25}
+.result{min-height:28px;color:#ffe3a1;font-weight:800;margin-top:12px}
+.big-number{font-size:clamp(50px,12vw,100px);font-weight:1000;color:#ffe0a0;text-shadow:0 0 35px #ff9fca88}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:10;overflow:hidden}
+.conf{position:absolute;top:-15px;width:8px;height:13px;animation:fall 3.5s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(760deg);opacity:.2}}
+.balloon{position:absolute;bottom:-150px;width:58px;height:72px;border-radius:50% 50% 46% 46%;opacity:.78;animation:rise 13s linear infinite}
+.balloon:after{content:"";position:absolute;bottom:-35px;left:50%;height:38px;border-left:1px solid #ffffff88}
+@keyframes rise{to{transform:translateY(-115vh) translateX(30px)}}
+input[type=file]{display:none}
+.music-status{font-size:12px;color:#e8d7ef;margin-top:9px}
+.footer-note{font-size:11px;color:#c6b5d4;text-align:center;padding:0 12px 10px}
+@media(max-width:560px){.scene{min-height:70svh;border-radius:23px;padding:24px 18px}.nav button{min-width:88px;padding:11px 14px}.navcenter{display:none}.topbar{padding-top:10px}.cake{transform:scale(.88);margin:0 auto}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div id="stars"></div><div id="confetti"></div>
+<div id="app">
+<header class="topbar"><div class="brand">✦ A LITTLE WORLD FOR MUSKAN ✦</div><div class="pill" id="counter">01 / 28</div></header>
+<div class="progress"><span id="progress"></span></div>
+<main id="scenes">
+<section class="scene active">
+<div class="eyebrow">A little surprise is waiting</div><div class="hero-art"><div class="orb"></div><div class="ring"></div><span class="sparkle s1">✦</span><span class="sparkle s2">✨</span><span class="sparkle s3">♡</span><span class="sparkle s4">✧</span></div>
+<h1 class="gold">Hey, Muskan!</h1><p>Some surprises are wrapped in boxes. This one is wrapped in a little bit of magic, lots of smiles and a whole lot of love.</p>
+<div class="btnrow"><button class="btn" onclick="next()">Open your surprise ✨</button></div>
+</section>
+<section class="scene"><div class="eyebrow">Welcome to your magical day</div><div class="scene-art">🎀</div><h2 class="gold">This little world is all yours</h2><p>For the girl with a bright smile and a world of dreams. Today, every sparkle, colour and happy moment is here to celebrate you.</p></section>
+<section class="scene"><div class="eyebrow">A sky full of wishes</div><div class="scene-art">🎈</div><h2>Make a wish, Muskan!</h2><p>Imagine the prettiest sky, the softest lights and balloons carrying your biggest dreams up into the stars.</p><div class="btnrow"><button class="btn" onclick="balloons()">Send wishes into the sky 🎈</button></div></section>
+<section class="scene"><div class="eyebrow">A little sparkle</div><div class="scene-art">✨</div><h2 class="gold">You make ordinary days brighter</h2><p>Keep being curious. Keep asking questions. Keep laughing loudly. The world needs your special kind of sparkle.</p></section>
+<section class="scene"><div class="eyebrow">Your birthday colour palette</div><h2>Pick your favourite glow</h2><p>Tap a colour and watch the celebration change.</p><div class="cards"><button class="tile clickable" onclick="setGlow('#ff77bd')"><span>🌸</span><b>Rose pink</b></button><button class="tile clickable" onclick="setGlow('#9c8bff')"><span>💜</span><b>Dreamy purple</b></button><button class="tile clickable" onclick="setGlow('#ffd477')"><span>🌟</span><b>Golden glow</b></button><button class="tile clickable" onclick="setGlow('#78d9d2')"><span>🫧</span><b>Mint magic</b></button></div><div class="result" id="glowResult"></div></section>
+<section class="scene"><div class="eyebrow">A tiny birthday parade</div><div class="scene-art">🎊</div><h2>Let the celebration begin!</h2><p>Confetti in the air, music in the background and a smile that refuses to go away.</p><div class="btnrow"><button class="btn" onclick="confetti(130)">Make it rain confetti 🎊</button></div></section>
+<section class="scene"><div class="eyebrow">A little reminder</div><div class="scene-art">🌈</div><h2 class="gold">Dream big, little star</h2><p>You can learn amazing things, make wonderful friends and do more than you can imagine. Take one happy step at a time.</p></section>
+<section class="scene"><div class="eyebrow">Choose your birthday treat</div><h2>Which treat would you pick?</h2><div class="cards"><button class="tile clickable" onclick="answer('Cupcakes are a sweet choice! 🧁')"><span>🧁</span><b>Cupcakes</b></button><button class="tile clickable" onclick="answer('A mountain of ice cream! 🍦')"><span>🍦</span><b>Ice cream</b></button><button class="tile clickable" onclick="answer('Chocolate makes everything sweeter! 🍫')"><span>🍫</span><b>Chocolate</b></button><button class="tile clickable" onclick="answer('A birthday cake is a classic! 🎂')"><span>🎂</span><b>Birthday cake</b></button></div><div class="result" id="answerResult"></div></section>
+<section class="scene"><div class="eyebrow">A little birthday magic</div><div class="scene-art">🦋</div><h2>May your days feel magical</h2><p>May you find joy in tiny things: a new story, a beautiful sunset, a funny joke and a day spent with people who care about you.</p></section>
+<section class="scene"><div class="eyebrow">The grand cake reveal</div><h2 class="gold">A cake made for Muskan</h2><div class="cake" id="cake"><div class="flame"></div><div class="candle"></div><div class="cake-top"></div><div class="cake-side"></div><div class="cake-base"></div></div><p>Take a deep breath and make your birthday wish.</p><div class="btnrow"><button class="btn" onclick="blowCake()">Blow the candles 🕯️</button></div><div class="result" id="cakeResult"></div></section>
+<section class="scene"><div class="eyebrow">Your wish is on its way</div><div class="scene-art">🌠</div><h2>Wish made?</h2><p>Keep that wish safe in your heart. May the year ahead bring you lovely surprises, happy discoveries and many reasons to smile.</p><div class="btnrow"><button class="btn" onclick="confetti(90)">Send my wish to the stars ✨</button></div></section>
+<section class="scene"><div class="eyebrow">A mystery is waiting</div><h2>Can you open the surprise?</h2><div class="gift" id="gift" onclick="openGift()"><div class="lid"></div><div class="box"></div><div class="ribbon"></div></div><p id="giftText">Tap the gift box to unwrap a little happiness.</p></section>
+<section class="scene"><div class="eyebrow">Surprise number one</div><div class="scene-art">🌟</div><h2 class="gold">You are one of a kind</h2><p>There is nobody else quite like you. Your ideas, your laugh and the way you see the world make you wonderfully you.</p></section>
+<section class="scene"><div class="eyebrow">A fun little quiz</div><h2>What makes a birthday extra special?</h2><div class="cards"><button class="choice" onclick="quiz('Correct! The people and memories make it special. 💗')">Happy memories 💗</button><button class="choice" onclick="quiz('That is fun too, but memories last the longest! 😊')">Only presents 🎁</button><button class="choice" onclick="quiz('Cake is delicious, but love makes the day special! 🎂')">Only cake 🎂</button></div><div class="result" id="quizResult"></div></section>
+<section class="scene"><div class="eyebrow">A tiny adventure</div><div class="scene-art">🗺️</div><h2>Adventure is calling!</h2><p>May you explore new places, read exciting stories, learn cool things and collect memories that make you smile for years.</p></section>
+<section class="scene"><div class="eyebrow">A little star game</div><h2>Catch the lucky star!</h2><p>Tap the star three times to collect your birthday luck.</p><button class="btn" style="font-size:34px;padding:18px 30px" onclick="catchStar()">⭐</button><div class="result" id="starResult">Stars collected: 0 / 3</div></section>
+<section class="scene"><div class="eyebrow">A message from me</div><div class="scene-art">💌</div><h2 class="gold">A special note for you</h2><p>Dear Muskan, I hope you always stay happy, confident and full of wonder. Never stop smiling, learning and being your lovely self. You deserve a year full of beautiful moments.</p><p class="pink"><b>With lots of good wishes, from Alam ❤️</b></p></section>
+<section class="scene"><div class="eyebrow">Keep shining</div><div class="scene-art">🌙</div><h2>Even the stars have a little competition</h2><p>Because your smile can light up a room. May you always have the courage to be yourself and the kindness to make others smile too.</p></section>
+<section class="scene"><div class="eyebrow">Pick a birthday superpower</div><h2>If you could have one superpower…</h2><div class="cards"><button class="tile clickable" onclick="answer2('Flying high above the clouds! 🪽')"><span>🪽</span><b>Flying</b></button><button class="tile clickable" onclick="answer2('A brilliant mind for every mystery! 🧠')"><span>🧠</span><b>Super brain</b></button><button class="tile clickable" onclick="answer2('The power to spread happiness! 💖')"><span>💖</span><b>Make people happy</b></button></div><div class="result" id="powerResult"></div></section>
+<section class="scene"><div class="eyebrow">A world of possibilities</div><div class="scene-art">🚀</div><h2 class="gold">Your story is just beginning</h2><p>There are so many wonderful things waiting for you. Be brave enough to try, patient enough to learn and happy enough to enjoy the journey.</p></section>
+<section class="scene"><div class="eyebrow">A little birthday photo moment</div><div class="scene-art">📸</div><h2>Smile for the imaginary camera!</h2><p>Save this moment in your memory: a little celebration made just for you, with all the sparkle a birthday deserves.</p><div class="btnrow"><button class="btn" onclick="confetti(100)">Click! 📸</button></div></section>
+<section class="scene"><div class="eyebrow">A wish for your year</div><div class="scene-art">🌻</div><h2>May you grow like a sunflower</h2><p>Always turn towards the light. May every new day bring you a reason to learn something, try something or laugh about something.</p></section>
+<section class="scene"><div class="eyebrow">The music moment</div><div class="scene-art">🎶</div><h2 class="gold">A song for the celebration</h2><p>Choose your own authorised audio file for “Main Agar Kahoon”. Your browser will play it here after you press play.</p><label class="btn" for="musicFile">Choose song file 🎵</label><input id="musicFile" type="file" accept="audio/*"><div class="btnrow"><button class="btn secondary" onclick="toggleMusic()">Play / Pause music</button></div><div class="music-status" id="musicStatus">No audio file selected yet.</div><audio id="audio" loop></audio></section>
+<section class="scene"><div class="eyebrow">A sky full of sparkle</div><div class="scene-art">🎆</div><h2>Let the night shine for you</h2><p>May your year be as bright as fireworks and as peaceful as a sky full of stars.</p><div class="btnrow"><button class="btn" onclick="confetti(180)">Start the fireworks ✨</button></div></section>
+<section class="scene"><div class="eyebrow">One more little wish</div><div class="scene-art">🧸</div><h2>Stay sweet, stay strong</h2><p>Be kind to yourself, be kind to others and remember that every big achievement begins with a small step.</p></section>
+<section class="scene"><div class="eyebrow">A birthday promise</div><div class="scene-art">🤝</div><h2>Promise yourself three things</h2><div class="cards"><div class="tile"><span>🌱</span><b>Keep learning</b></div><div class="tile"><span>💛</span><b>Be kind</b></div><div class="tile"><span>🌈</span><b>Never stop dreaming</b></div></div></section>
+<section class="scene"><div class="eyebrow">Your celebration continues</div><div class="scene-art">🎁</div><h2 class="gold">The best is yet to come</h2><p>May your days be filled with friendship, family, laughter, exciting discoveries and countless happy surprises.</p></section>
+<section class="scene"><div class="eyebrow">A final countdown</div><div class="big-number" id="countdown">3</div><h2>Ready for the big moment?</h2><p>Get ready, Muskan. This celebration is all about you!</p><div class="btnrow"><button class="btn" onclick="countDown()">Start countdown ✨</button></div></section>
+<section class="scene"><div class="eyebrow">Made with warm wishes</div><div class="hero-art"><div class="orb"></div><div class="ring"></div><span class="sparkle s1">🎉</span><span class="sparkle s2">💖</span><span class="sparkle s3">✨</span><span class="sparkle s4">🎂</span></div><h1 class="gold">Happy Birthday, Muskan!</h1><p>Keep smiling, keep shining and keep being wonderfully you. May this year be your happiest adventure yet.</p><p class="pink"><b>Lots of love and best wishes — Alam ❤️</b></p><div class="btnrow"><button class="btn" onclick="confetti(220)">Celebrate again! 🎊</button></div></section>
+</main>
+<div class="nav"><button class="btn secondary" id="back" onclick="prev()" disabled>← Back</button><div class="navcenter">A little journey made just for you ✨</div><button class="btn" id="next" onclick="next()">Next →</button></div>
+<div class="footer-note">A little birthday surprise, made with care ✦</div>
+</div>
+<script>
+const scenes=[...document.querySelectorAll('.scene')];let index=0,starCount=0,countTimer=null;
+const counter=document.getElementById('counter'),progress=document.getElementById('progress'),back=document.getElementById('back'),nextBtn=document.getElementById('next');
+function show(i){index=Math.max(0,Math.min(scenes.length-1,i));scenes.forEach((s,n)=>s.classList.toggle('active',n===index));counter.textContent=String(index+1).padStart(2,'0')+' / '+String(scenes.length).padStart(2,'0');progress.style.width=((index+1)/scenes.length*100)+'%';back.disabled=index===0;nextBtn.disabled=index===scenes.length-1;nextBtn.textContent=index===scenes.length-1?'The End ✨':'Next →';}
+function next(){if(index<scenes.length-1){show(index+1);if(index===scenes.length-1)confetti(160)}}
+function prev(){show(index-1)}
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')next();if(e.key==='ArrowLeft')prev()});
+function confetti(n=100){const root=document.getElementById('confetti');const colors=['#ff80bd','#ffd879','#a895ff','#8be6dc','#fff'];for(let i=0;i<n;i++){let el=document.createElement('i');el.className='conf';el.style.left=Math.random()*100+'%';el.style.background=colors[Math.floor(Math.random()*colors.length)];el.style.animationDelay=Math.random()*.9+'s';el.style.animationDuration=(2.4+Math.random()*2)+'s';el.style.transform='rotate('+Math.random()*360+'deg)';root.appendChild(el);setTimeout(()=>el.remove(),5200)}}
+function balloons(){for(let i=0;i<14;i++){let b=document.createElement('div');b.className='balloon';b.style.left=Math.random()*95+'%';b.style.background=['#ff83bd','#a994ff','#ffd477','#8bded4'][i%4];b.style.animationDelay=Math.random()*3+'s';document.body.appendChild(b);setTimeout(()=>b.remove(),15000)}confetti(45)}
+function setGlow(c){document.documentElement.style.setProperty('--pink',c);document.querySelector('.scene.active').style.boxShadow='0 30px 90px #0007,0 0 55px '+c+'55';document.getElementById('glowResult').textContent='Your birthday glow is selected! ✨'}
+function answer(t){document.getElementById('answerResult').textContent=t}
+function answer2(t){document.getElementById('powerResult').textContent=t}
+function quiz(t){document.getElementById('quizResult').textContent=t}
+function blowCake(){document.getElementById('cake').classList.add('blown');document.getElementById('cakeResult').textContent='Wish sent! May it come true! 🌟';confetti(75)}
+function openGift(){document.getElementById('gift').classList.add('open');document.getElementById('giftText').textContent='Surprise! You are amazing, Muskan! Keep shining! 💖';confetti(55)}
+function catchStar(){starCount=Math.min(3,starCount+1);document.getElementById('starResult').textContent='Stars collected: '+starCount+' / 3'+(starCount===3?' — You caught your birthday luck! 🌟':'');if(starCount===3)confetti(60)}
+function countDown(){let n=3;const el=document.getElementById('countdown');if(countTimer)clearInterval(countTimer);el.textContent=n;countTimer=setInterval(()=>{n--;el.textContent=n>0?n:'🎉';if(n<=0){clearInterval(countTimer);confetti(200)}},900)}
+const audio=document.getElementById('audio'),musicStatus=document.getElementById('musicStatus');
+document.getElementById('musicFile').addEventListener('change',e=>{const file=e.target.files[0];if(!file)return;audio.src=URL.createObjectURL(file);musicStatus.textContent='Ready: '+file.name+' — press Play / Pause to start.'});
+function toggleMusic(){if(!audio.src){musicStatus.textContent='First choose your authorised audio file above.';return}if(audio.paused){audio.play().then(()=>musicStatus.textContent='Music is playing 🎵').catch(()=>musicStatus.textContent='Tap again to allow playback.')}else{audio.pause();musicStatus.textContent='Music paused.'}}
+for(let i=0;i<85;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';s.style.opacity=.2+Math.random()*.7;document.getElementById('stars').appendChild(s)}
+show(0);
+</script>
+</body></html>
